@@ -188,7 +188,7 @@ export function SiteNav() {
                 fontFamily: "var(--font-handwriting)",
               }}
             >
-              REM — an interactive sleep data story
+              REM
             </p>
           </motion.div>
         )}

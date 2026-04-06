@@ -23,7 +23,7 @@ const BRAIN_REGIONS: Region[] = [
     label: "Prefrontal Cortex",
     subtitle: "Attention & Decision-Making",
     description:
-      "The brain's executive hub — responsible for focus, impulse control, planning, and complex decisions. Among the first regions to degrade under sleep deprivation.",
+      "The brain's executive hub, responsible for focus, impulse control, planning, and complex decisions. Among the first regions to degrade under sleep deprivation.",
     sleepEffect:
       "Sleep loss reduces PFC activity, making it harder to concentrate, filter distractions, and think clearly.",
     researchNote:
@@ -38,7 +38,7 @@ const BRAIN_REGIONS: Region[] = [
     label: "Hippocampus",
     subtitle: "Learning & Memory",
     description:
-      "Deep within the medial temporal lobe, the hippocampus converts experiences into lasting memories. Sleep — especially slow-wave sleep — is essential for this consolidation process.",
+      "Deep within the medial temporal lobe, the hippocampus converts experiences into lasting memories. Slow-wave sleep is especially essential for this consolidation process.",
     sleepEffect:
       "Sleep deprivation impairs the hippocampus's ability to encode new memories and replay them during consolidation.",
     researchNote:
@@ -53,7 +53,7 @@ const BRAIN_REGIONS: Region[] = [
     label: "Amygdala",
     subtitle: "Emotional Regulation",
     description:
-      "The amygdala detects emotional salience — threats, rewards, social signals. Normally kept in check by the prefrontal cortex, it becomes overactive under sleep loss.",
+      "The amygdala detects emotional salience: threats, rewards, social signals. Normally kept in check by the prefrontal cortex, it becomes overactive under sleep loss.",
     sleepEffect:
       "The prefrontal-amygdala regulatory circuit weakens. Negative stimuli feel more intense. Emotional regulation becomes harder.",
     researchNote:

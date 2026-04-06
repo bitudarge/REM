@@ -31,16 +31,16 @@ function computeCell(hours: number, stress: number): number {
 
 function getInterpretation(hours: number, stress: number, value: number): string {
   if (value >= 85) {
-    return `${hours}h sleep with stress ${stress}/10 puts the brain near peak vigilance — attention and reaction time are close to full potential.`;
+    return `${hours}h sleep with stress ${stress}/10 puts the brain near peak vigilance. Attention and reaction time are close to full potential.`;
   }
   if (value >= 70) {
     return `Adequate sleep, but elevated stress is shaving alertness. You're clear and functional, just not fully optimized.`;
   }
   if (value >= 55) {
-    return `Moderate vigilance. Sleep and stress are working against each other here — expect friction on demanding cognitive tasks.`;
+    return `Moderate vigilance. Sleep and stress are working against each other here. Expect friction on demanding cognitive tasks.`;
   }
   if (value >= 40) {
-    return `Noticeably reduced alertness. Sleep debt and elevated stress are compounding — sustained focus becomes measurably harder.`;
+    return `Noticeably reduced alertness. Sleep debt and elevated stress are compounding. Sustained focus becomes measurably harder.`;
   }
   return `Significantly impaired vigilance. This combination substantially limits the brain's ability to maintain alertness and attention.`;
 }

@@ -4,7 +4,7 @@ import { ProgressBar } from "@/components/ui/ProgressBar";
 import { SiteNav } from "@/components/ui/SiteNav";
 
 export const metadata: Metadata = {
-  title: "REM — How sleep loss changes your brain",
+  title: "REM",
   description:
     "An interactive data story exploring how sleep deprivation affects attention, memory, mood, and brain function. With a personalized simulation.",
   keywords: ["sleep deprivation", "brain", "cognition", "neuroscience", "REM sleep", "data visualization"],

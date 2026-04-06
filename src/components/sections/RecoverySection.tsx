@@ -403,7 +403,7 @@ export function RecoverySection() {
               className="mt-3 text-sm"
               style={{ color: "#9b8c7a", fontFamily: "Caveat, cursive" }}
             >
-              — Matthew Walker, <em>Why We Sleep</em>
+              Matthew Walker, <em>Why We Sleep</em>
             </p>
           </blockquote>
         </motion.div>

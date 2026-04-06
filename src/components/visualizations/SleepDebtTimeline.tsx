@@ -24,13 +24,13 @@ function buildInterpretation(
   avgHours: string
 ): string {
   if (totalDebt === 0) {
-    return "All four nights were within the optimal range. Your sleep bank looks healthy — no cumulative deficit to recover from.";
+    return "All four nights were within the optimal range. Your sleep bank looks healthy with no cumulative deficit to recover from.";
   }
   if (totalDebt <= 2) {
     return `A small deficit accumulated over these 4 nights. One or two good nights of sleep should be enough to fully restore your baseline.`;
   }
   if (totalDebt <= 5) {
-    return `Averaging around ${avgHours}h per night — below the 8h target — means cumulative fatigue is building. Expect some fog and reduced reaction speed until you catch up.`;
+    return `Averaging around ${avgHours}h per night, below the 8h target, means cumulative fatigue is building. Expect some fog and reduced reaction speed until you catch up.`;
   }
   return `Significant sleep debt across these 4 nights (avg ${avgHours}h/night). Vigilance, mood stability, and working memory are likely all noticeably affected.`;
 }
@@ -54,9 +54,9 @@ export function SleepDebtTimeline({ inputs }: SleepDebtTimelineProps) {
     if (!svgRef.current || !containerRef.current) return;
 
     const containerW = containerRef.current.offsetWidth || 500;
-    const margin = { top: 48, right: 44, bottom: 80, left: 60 };
+    const margin = { top: 28, right: 24, bottom: 52, left: 52 };
     const W = Math.min(containerW, 560) - margin.left - margin.right;
-    const H = 300;
+    const H = 240;
 
     // Recompute inside effect from inputs (avoids closure over stale data)
     const pts = buildData(inputs);
@@ -115,12 +115,12 @@ export function SleepDebtTimeline({ inputs }: SleepDebtTimelineProps) {
       .attr("x", W - 6)
       .attr("y", y(8) + 4)
       .attr("text-anchor", "end")
-      .attr("font-size", 11)
+      .attr("font-size", 13)
       .attr("fill", "#5a8a5f")
-      .attr("opacity", 0.72)
+      .attr("opacity", 0.9)
       .attr("font-family", "Caveat, cursive")
-      .attr("font-weight", "600")
-      .text("7–9h optimal");
+      .attr("font-weight", "700")
+      .text("7-9h optimal");
 
     // ── Deficit fill area ─────────────────────────────────────────────────
     const areaGen = d3
@@ -184,14 +184,14 @@ export function SleepDebtTimeline({ inputs }: SleepDebtTimelineProps) {
         .attr("opacity", 1);
 
       // Hours label — always above dot if there's room; otherwise below
-      const labelAbove = py >= 34;
-      const labelDy = labelAbove ? -26 : 34;
+      const labelAbove = py >= 30;
+      const labelDy = labelAbove ? -22 : 28;
 
       g.append("text")
         .attr("x", px)
         .attr("y", py + labelDy)
         .attr("text-anchor", "middle")
-        .attr("font-size", 15)
+        .attr("font-size", 17)
         .attr("fill", dotColor)
         .attr("font-weight", "700")
         .attr("font-family", "Caveat, cursive")
@@ -215,10 +215,10 @@ export function SleepDebtTimeline({ inputs }: SleepDebtTimelineProps) {
           .attr("x", defX)
           .attr("y", defY)
           .attr("text-anchor", anchor)
-          .attr("font-size", 11)
+          .attr("font-size", 13)
           .attr("fill", "#d95f3b")
           .attr("font-family", "Caveat, cursive")
-          .attr("font-weight", "600")
+          .attr("font-weight", "700")
           .attr("opacity", 0)
           .text(`−${deficit}h`)
           .transition()
@@ -237,14 +237,12 @@ export function SleepDebtTimeline({ inputs }: SleepDebtTimelineProps) {
       .call((ax) =>
         ax
           .selectAll("text")
-          .style("fill", "#6b5c4a")
-          .style("font-size", "13px")
+          .style("fill", "#4a3828")
+          .style("font-size", "14px")
           .style("font-family", "Caveat, cursive")
-          .style("font-weight", "600")
-          .attr("transform", "rotate(-10)")
-          .attr("text-anchor", "end")
-          .attr("dx", "-2px")
-          .attr("dy", "6px")
+          .style("font-weight", "700")
+          .attr("text-anchor", "middle")
+          .attr("dy", "8px")
       );
 
     // Y-axis
@@ -261,10 +259,10 @@ export function SleepDebtTimeline({ inputs }: SleepDebtTimelineProps) {
       .call((ax) =>
         ax
           .selectAll("text")
-          .style("fill", "#9b8c7a")
-          .style("font-size", "12px")
+          .style("fill", "#6b5c4a")
+          .style("font-size", "13px")
           .style("font-family", "Caveat, cursive")
-          .style("font-weight", "600")
+          .style("font-weight", "700")
       );
   }, [inputs]);
 
@@ -311,7 +309,7 @@ export function SleepDebtTimeline({ inputs }: SleepDebtTimelineProps) {
             }}
           >
             <span style={{ fontSize: 15 }}>✓</span>
-            No sleep deficit — all nights within optimal range
+            No sleep deficit, all nights within optimal range
           </span>
         </div>
       )}
@@ -321,7 +319,7 @@ export function SleepDebtTimeline({ inputs }: SleepDebtTimelineProps) {
         <svg
           ref={svgRef}
           className="w-full overflow-visible"
-          style={{ minHeight: 320 }}
+          style={{ minHeight: 240 }}
         />
       </div>
 

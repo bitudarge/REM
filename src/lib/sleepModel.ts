@@ -202,7 +202,7 @@ export function generateInterpretation(scores: SleepScores, inputs: SleepInputs)
     vigilance:
       scores.vigilance >= 80
         ? `${hoursNote} your modeled vigilance is ${vigilanceLabel}. Sustaining focused attention should feel relatively natural today.`
-        : `${hoursNote} your modeled vigilance is ${vigilanceLabel}. Sustained attention tasks may feel effortful — brief breaks can help.`,
+        : `${hoursNote} your modeled vigilance is ${vigilanceLabel}. Sustained attention tasks may feel effortful; brief breaks can help.`,
 
     memory:
       scores.memory >= 75
@@ -212,19 +212,19 @@ export function generateInterpretation(scores: SleepScores, inputs: SleepInputs)
     moodStability:
       scores.moodStability >= 75
         ? `Your modeled mood stability is ${moodLabel}. Emotional regulation should feel within your normal range today.`
-        : `Your modeled mood stability is ${moodLabel}. You may find yourself more reactive to stress or negative stimuli than usual — this is a known effect of sleep reduction.`,
+        : `Your modeled mood stability is ${moodLabel}. You may find yourself more reactive to stress or negative stimuli than usual. This is a known effect of sleep reduction.`,
 
     reactionTime:
       scores.reactionTime >= 75
         ? `Your modeled reaction speed is ${rtLabel}. Quick-response tasks should feel manageable today.`
-        : `Your modeled reaction speed appears ${rtLabel}. Tasks requiring fast responses — including driving — may feel less reliable today.`,
+        : `Your modeled reaction speed appears ${rtLabel}. Tasks requiring fast responses, including driving, may feel less reliable today.`,
 
     sleepDebt:
       scores.sleepDebt <= 1
         ? `Your sleep debt is minimal at ${scores.sleepDebt}h. You're operating close to your baseline.`
         : scores.sleepDebt <= 4
         ? `You've accumulated approximately ${scores.sleepDebt} hours of sleep debt over the past 4 nights. Recovery typically requires several nights of adequate sleep.`
-        : `Your estimated sleep debt is ${scores.sleepDebt} hours — a notable cumulative deficit. Performance may be impaired even if you don't feel particularly tired.`,
+        : `Your estimated sleep debt is ${scores.sleepDebt} hours, a notable cumulative deficit. Performance may be impaired even if you don't feel particularly tired.`,
 
     overall:
       scores.overallWellbeing >= 80
