@@ -1,0 +1,45 @@
+{
+  "comment": "Simulated PVT-inspired data for visualization. Replace with actual PVT dataset from OpenNeuro or similar.",
+  "description": "Psychomotor Vigilance Test (PVT) estimated lapse rates by sleep condition. Lapses = reaction times > 500ms.",
+  "datasetReference": "Plug in: OpenNeuro ds003710 (Stockholm Sleepy Brain), OpenNeuro resting-state EEG + PVT dataset, or Aperture Neuro mood+sleep variability resource.",
+  "pvtByHours": [
+    { "hours": 3, "meanRT_ms": 380, "lapseCount": 28, "sd": 120 },
+    { "hours": 4, "meanRT_ms": 330, "lapseCount": 18, "sd": 95 },
+    { "hours": 5, "meanRT_ms": 295, "lapseCount": 12, "sd": 80 },
+    { "hours": 6, "meanRT_ms": 268, "lapseCount": 7, "sd": 62 },
+    { "hours": 7, "meanRT_ms": 248, "lapseCount": 4, "sd": 45 },
+    { "hours": 8, "meanRT_ms": 235, "lapseCount": 2, "sd": 35 },
+    { "hours": 9, "meanRT_ms": 230, "lapseCount": 1, "sd": 30 }
+  ],
+  "simulatedParticipants": [
+    { "id": 1, "hours": 6.5, "quality": 6, "vigilance": 74, "mood": 65, "memory": 70 },
+    { "id": 2, "hours": 7.0, "quality": 7, "vigilance": 80, "mood": 72, "memory": 76 },
+    { "id": 3, "hours": 5.5, "quality": 5, "vigilance": 61, "mood": 55, "memory": 59 },
+    { "id": 4, "hours": 8.0, "quality": 8, "vigilance": 91, "mood": 85, "memory": 89 },
+    { "id": 5, "hours": 4.0, "quality": 4, "vigilance": 48, "mood": 42, "memory": 46 },
+    { "id": 6, "hours": 7.5, "quality": 8, "vigilance": 87, "mood": 80, "memory": 84 },
+    { "id": 7, "hours": 6.0, "quality": 5, "vigilance": 68, "mood": 60, "memory": 64 },
+    { "id": 8, "hours": 9.0, "quality": 9, "vigilance": 96, "mood": 90, "memory": 93 },
+    { "id": 9, "hours": 5.0, "quality": 4, "vigilance": 55, "mood": 48, "memory": 52 },
+    { "id": 10, "hours": 8.5, "quality": 7, "vigilance": 92, "mood": 86, "memory": 90 },
+    { "id": 11, "hours": 3.5, "quality": 3, "vigilance": 38, "mood": 30, "memory": 36 },
+    { "id": 12, "hours": 7.0, "quality": 6, "vigilance": 79, "mood": 70, "memory": 75 },
+    { "id": 13, "hours": 6.5, "quality": 7, "vigilance": 76, "mood": 68, "memory": 73 },
+    { "id": 14, "hours": 8.0, "quality": 9, "vigilance": 94, "mood": 88, "memory": 92 },
+    { "id": 15, "hours": 5.5, "quality": 6, "vigilance": 64, "mood": 58, "memory": 62 },
+    { "id": 16, "hours": 7.5, "quality": 7, "vigilance": 85, "mood": 77, "memory": 82 },
+    { "id": 17, "hours": 4.5, "quality": 4, "vigilance": 52, "mood": 45, "memory": 50 },
+    { "id": 18, "hours": 6.0, "quality": 6, "vigilance": 70, "mood": 63, "memory": 67 },
+    { "id": 19, "hours": 9.0, "quality": 8, "vigilance": 95, "mood": 89, "memory": 92 },
+    { "id": 20, "hours": 7.0, "quality": 8, "vigilance": 83, "mood": 76, "memory": 80 }
+  ],
+  "moodByHours": [
+    { "hours": 3, "positiveAffect": 30, "negativeAffect": 72, "sd": 14 },
+    { "hours": 4, "positiveAffect": 38, "negativeAffect": 64, "sd": 12 },
+    { "hours": 5, "positiveAffect": 48, "negativeAffect": 55, "sd": 11 },
+    { "hours": 6, "positiveAffect": 60, "negativeAffect": 44, "sd": 9 },
+    { "hours": 7, "positiveAffect": 72, "negativeAffect": 34, "sd": 8 },
+    { "hours": 8, "positiveAffect": 82, "negativeAffect": 24, "sd": 6 },
+    { "hours": 9, "positiveAffect": 88, "negativeAffect": 18, "sd": 5 }
+  ]
+}

@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Caveat:wght@400;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Custom Properties ────────────────────────────────────────────────────── */
+
+:root {
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-handwriting: 'Caveat', cursive;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+  --color-cream: #faf6ef;
+  --color-paper: #fffef9;
+  --color-dark: #2a2118;
+  --color-coral: #d95f3b;
+  --color-sage: #5a8a5f;
+  --color-amber: #e8c040;
+  --color-blue: #3d6fa8;
+  --color-purple: #8b6b9a;
+  --color-rose: #d4788a;
+  --color-muted: #9b8c7a;
+  --color-border: #e8dfd0;
+}
+
+/* ─── Base ──────────────────────────────────────────────────────────────────── */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-dark);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+}
+
+/* ─── Typography defaults ───────────────────────────────────────────────────── */
+
+h1, h2 {
+  font-family: var(--font-display);
+  font-variation-settings: 'opsz' 144;
+}
+
+h3, h4 {
+  font-family: var(--font-display);
+  font-variation-settings: 'opsz' 72;
+}
+
+/* ─── Scrollbar ─────────────────────────────────────────────────────────────── */
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #faf6ef;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d4c9b8;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #d95f3b;
+}
+
+/* ─── Custom Range Slider ───────────────────────────────────────────────────── */
+
+input[type='range'] {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type='range']::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 0;
+  height: 0;
+}
+
+input[type='range']::-moz-range-thumb {
+  width: 0;
+  height: 0;
+  border: none;
+  background: transparent;
+}
+
+/* ─── Selection ─────────────────────────────────────────────────────────────── */
+
+::selection {
+  background: rgba(217, 95, 59, 0.2);
+  color: #2a2118;
+}
+
+/* ─── Utility Classes ───────────────────────────────────────────────────────── */
+
+.warm-card {
+  background: var(--color-paper);
+  border: 1px solid var(--color-border);
+  box-shadow: 0 2px 12px rgba(42, 33, 24, 0.08);
+}
+
+.postit {
+  background: #fef3c7;
+  box-shadow: 3px 3px 0 rgba(42, 33, 24, 0.12);
+  transform: rotate(-1.2deg);
+}
+
+.postit-right {
+  background: #fef3c7;
+  box-shadow: 3px 3px 0 rgba(42, 33, 24, 0.12);
+  transform: rotate(0.8deg);
+}
+
+.notebook-rule {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.handwriting {
+  font-family: var(--font-handwriting);
+}
+
+.editorial-serif {
+  font-family: var(--font-display);
+}
+
+/* Paper texture using pure CSS - subtle noise */
+.paper-texture {
+  position: relative;
+}
+
+.paper-texture::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+  pointer-events: none;
+  border-radius: inherit;
+  z-index: 0;
+}
+
+/* Dashed/torn paper edge effect */
+.torn-edge-bottom {
+  position: relative;
+}
+
+.torn-edge-bottom::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  right: 0;
+  height: 8px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 8' preserveAspectRatio='none'%3E%3Cpath d='M0 0 Q5 8 10 4 Q15 0 20 6 Q25 8 30 3 Q35 0 40 5 Q45 8 50 2 Q55 0 60 6 Q65 8 70 3 Q75 0 80 5 Q85 8 90 2 Q95 0 100 4 L100 8 L0 8 Z' fill='%23faf6ef'/%3E%3C/svg%3E")
+    no-repeat center / cover;
+}
+
+/* Section divider — ruled notebook line */
+.section-rule {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-border) 20%, var(--color-border) 80%, transparent);
+}
+
+/* ─── D3 / SVG Global Defaults ──────────────────────────────────────────────── */
+
+svg text {
+  font-family: var(--font-body);
+  fill: #9b8c7a;
+}
+
+svg .domain {
+  stroke: #e8dfd0;
+}
+
+svg .tick line {
+  stroke: #e8dfd0;
+}
+
+/* ─── Number input ──────────────────────────────────────────────────────────── */
+
+input[type='number']::-webkit-outer-spin-button,
+input[type='number']::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type='number'] {
+  -moz-appearance: textfield;
+}
+
+/* ─── Focus visible ─────────────────────────────────────────────────────────── */
+
+:focus-visible {
+  outline: 2px solid #d95f3b;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* ─── Responsive ────────────────────────────────────────────────────────────── */
+
+@media (max-width: 768px) {
+  html {
+    font-size: 15px;
+  }
+}

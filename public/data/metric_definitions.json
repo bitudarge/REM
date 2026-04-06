@@ -1,0 +1,64 @@
+{
+  "metrics": {
+    "vigilance": {
+      "id": "vigilance",
+      "label": "Vigilance",
+      "shortLabel": "Vigilance",
+      "description": "Your ability to sustain focused attention over time. Sleep loss rapidly degrades vigilance, making it harder to detect and respond to stimuli reliably.",
+      "brainRegion": "prefrontal_cortex",
+      "unit": "score",
+      "range": [0, 100],
+      "color": "#3b82f6",
+      "icon": "eye",
+      "researchNote": "Based on patterns from PVT (Psychomotor Vigilance Test) research. Sleep restriction to 6h/night produces vigilance deficits equivalent to total sleep deprivation after 10 days (Van Dongen et al., 2003)."
+    },
+    "memory": {
+      "id": "memory",
+      "label": "Memory Consolidation",
+      "shortLabel": "Memory",
+      "description": "Sleep is critical for encoding and consolidating new memories. Both REM and slow-wave sleep play distinct roles in memory formation.",
+      "brainRegion": "hippocampus",
+      "unit": "score",
+      "range": [0, 100],
+      "color": "#8b5cf6",
+      "icon": "brain",
+      "researchNote": "Sleep deprivation impairs hippocampal function and reduces synaptic plasticity. Declarative and procedural memory consolidation both rely on sufficient sleep duration and quality."
+    },
+    "moodStability": {
+      "id": "moodStability",
+      "label": "Mood Stability",
+      "shortLabel": "Mood",
+      "description": "Sleep loss heightens emotional reactivity, making it harder to regulate your feelings and increasing sensitivity to negative stimuli.",
+      "brainRegion": "amygdala",
+      "unit": "score",
+      "range": [0, 100],
+      "color": "#ec4899",
+      "icon": "heart",
+      "researchNote": "Sleep-deprived individuals show ~60% greater amygdala reactivity to negative stimuli (Yoo et al., 2007). The prefrontal-amygdala regulatory connection is particularly vulnerable to sleep loss."
+    },
+    "reactionTime": {
+      "id": "reactionTime",
+      "label": "Reaction Speed",
+      "shortLabel": "Reaction",
+      "description": "How quickly you respond to unexpected events. Even mild sleep restriction significantly slows reaction time, affecting driving, sports, and complex tasks.",
+      "brainRegion": "prefrontal_cortex",
+      "unit": "score",
+      "range": [0, 100],
+      "color": "#06b6d4",
+      "icon": "zap",
+      "researchNote": "After 17-19 hours of wakefulness, reaction time impairment is equivalent to a blood alcohol concentration of 0.05% (Dawson & Reid, 1997)."
+    },
+    "sleepDebt": {
+      "id": "sleepDebt",
+      "label": "Sleep Debt",
+      "shortLabel": "Debt",
+      "description": "The cumulative shortfall of sleep hours compared to your body's optimal need. Sleep debt builds over days and has compounding effects on function.",
+      "brainRegion": null,
+      "unit": "hours",
+      "range": [0, 20],
+      "color": "#f59e0b",
+      "icon": "clock",
+      "researchNote": "Sleep debt is real and accumulates. However, recovery is possible with consistent adequate sleep over multiple nights. Short-term napping provides partial relief."
+    }
+  }
+}

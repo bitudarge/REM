@@ -1,0 +1,68 @@
+{
+  "chapters": [
+    {
+      "id": "attention",
+      "title": "Attention & Vigilance",
+      "subtitle": "The first thing to go",
+      "step": 0,
+      "bodyText": "Even after a single night of reduced sleep, your ability to sustain focused attention begins to erode. The prefrontal cortex — the brain's command center — is exquisitely sensitive to sleep loss. Tasks that feel routine become effortful. Mistakes creep in. The world gets slightly harder to track.",
+      "stat": "17–19 hours of wakefulness produces attention impairment equivalent to a blood alcohol level of 0.05%",
+      "statSource": "Dawson & Reid, 1997",
+      "visualHint": "vigilance_chart",
+      "annotation": {
+        "x": 0.7,
+        "y": 0.3,
+        "text": "Lapses spike after 6h sleep",
+        "type": "callout"
+      }
+    },
+    {
+      "id": "memory",
+      "title": "Memory & Learning",
+      "subtitle": "Consolidation requires rest",
+      "step": 1,
+      "bodyText": "Sleep is not passive downtime for the brain. During slow-wave and REM sleep, the hippocampus replays the day's experiences, transferring them into long-term storage. Shortchange this process, and memories fail to consolidate. You may feel like you learned something — but it won't stick.",
+      "stat": "One night of total sleep deprivation reduces next-day learning capacity by up to 40%",
+      "statSource": "Walker & Stickgold, 2004",
+      "visualHint": "memory_chart",
+      "annotation": {
+        "x": 0.5,
+        "y": 0.2,
+        "text": "REM sleep critical for declarative memory",
+        "type": "callout"
+      }
+    },
+    {
+      "id": "mood",
+      "title": "Emotional Regulation",
+      "subtitle": "The amygdala off the leash",
+      "step": 2,
+      "bodyText": "A sleep-deprived brain is an emotionally reactive brain. The amygdala — your threat-detection center — becomes hyperactive, while the prefrontal cortex loses its ability to regulate it. The result: you're more easily upset, more pessimistic, more sensitive to perceived slights. Sleep debt doesn't just make you tired; it changes who you are.",
+      "stat": "Sleep-deprived subjects show ~60% greater amygdala reactivity to negative imagery",
+      "statSource": "Yoo et al., 2007",
+      "visualHint": "mood_chart",
+      "annotation": {
+        "x": 0.6,
+        "y": 0.4,
+        "text": "Amygdala reactivity spikes with sleep loss",
+        "type": "callout"
+      }
+    },
+    {
+      "id": "debt",
+      "title": "Cumulative Sleep Debt",
+      "subtitle": "It doesn't just reset",
+      "step": 3,
+      "bodyText": "We often imagine sleep as a nightly reset button. But the brain keeps a running ledger. Days of partial sleep loss compound into a growing debt that impairs function in ways that feel normal — because degraded performance becomes your new baseline. Recovery is gradual, taking multiple nights of adequate sleep.",
+      "stat": "After 10 days of 6h sleep/night, performance equals one full night of no sleep — but subjects rated themselves only 'slightly sleepy'",
+      "statSource": "Van Dongen et al., 2003",
+      "visualHint": "debt_chart",
+      "annotation": {
+        "x": 0.8,
+        "y": 0.5,
+        "text": "Impairment grows even when sleepiness plateaus",
+        "type": "callout"
+      }
+    }
+  ]
+}

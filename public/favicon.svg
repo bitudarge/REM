@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>
+    @keyframes pulse {
+      0%, 100% { opacity: 0.9; }
+      50% { opacity: 1; }
+    }
+    @keyframes glow {
+      0%, 100% { filter: drop-shadow(0 0 1px #d95f3b88); }
+      50% { filter: drop-shadow(0 0 3px #d95f3bcc); }
+    }
+    .brain { animation: pulse 2.4s ease-in-out infinite; }
+    .wave { animation: glow 2.4s ease-in-out infinite; }
+  </style>
+
+  <!-- Background -->
+  <rect width="32" height="32" rx="8" fill="#2a2118"/>
+
+  <!-- Brain shape -->
+  <g class="brain">
+    <!-- Left hemisphere -->
+    <path d="M 15.5,5.5
+      C 12,5.5 9,7 7.5,9.5
+      C 6,12 6,15 7,17.5
+      C 7.5,19 8.5,20.5 9,22
+      C 9.5,23.5 9.5,25 10.5,25.5
+      C 11.5,26 13,25.5 14,25
+      C 14.8,24.6 15.2,24 15.5,23.5
+      L 15.5,5.5 Z"
+      fill="#d95f3b" opacity="0.95"/>
+
+    <!-- Right hemisphere -->
+    <path d="M 16.5,5.5
+      C 20,5.5 23,7 24.5,9.5
+      C 26,12 26,15 25,17.5
+      C 24.5,19 23.5,20.5 23,22
+      C 22.5,23.5 22.5,25 21.5,25.5
+      C 20.5,26 19,25.5 18,25
+      C 17.2,24.6 16.8,24 16.5,23.5
+      L 16.5,5.5 Z"
+      fill="#d95f3b" opacity="0.95"/>
+
+    <!-- Longitudinal fissure -->
+    <line x1="16" y1="5.5" x2="16" y2="25" stroke="#2a2118" stroke-width="1.2"/>
+
+    <!-- Top gyri hints (left) -->
+    <path d="M 8.5,10 C 10,9 12,8.5 14.5,8.5" fill="none" stroke="#c04828" stroke-width="0.8" opacity="0.6"/>
+    <path d="M 7.5,14 C 9.5,13 11.5,12.5 14.5,13" fill="none" stroke="#c04828" stroke-width="0.8" opacity="0.6"/>
+    <path d="M 8,18.5 C 10,17.5 12,17 14.5,17.5" fill="none" stroke="#c04828" stroke-width="0.8" opacity="0.6"/>
+
+    <!-- Top gyri hints (right) -->
+    <path d="M 23.5,10 C 22,9 20,8.5 17.5,8.5" fill="none" stroke="#c04828" stroke-width="0.8" opacity="0.6"/>
+    <path d="M 24.5,14 C 22.5,13 20.5,12.5 17.5,13" fill="none" stroke="#c04828" stroke-width="0.8" opacity="0.6"/>
+    <path d="M 24,18.5 C 22,17.5 20,17 17.5,17.5" fill="none" stroke="#c04828" stroke-width="0.8" opacity="0.6"/>
+  </g>
+
+  <!-- Small sleep wave at bottom -->
+  <path class="wave" d="M 9,28.5 Q 11,27 13,28.5 Q 15,30 17,28.5 Q 19,27 21,28.5 Q 23,30 25,28.5"
+    fill="none" stroke="#e8c040" stroke-width="1" stroke-linecap="round"/>
+</svg>

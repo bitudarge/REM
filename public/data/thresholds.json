@@ -1,0 +1,27 @@
+{
+  "recommendedSleepHours": {
+    "adults": { "min": 7, "max": 9, "label": "Adults (18–64)" },
+    "teenagers": { "min": 8, "max": 10, "label": "Teenagers (13–18)" },
+    "olderAdults": { "min": 7, "max": 8, "label": "Older Adults (65+)" }
+  },
+  "sleepDebtThresholds": {
+    "none": { "max": 0, "label": "No debt", "color": "#22c55e" },
+    "mild": { "max": 2, "label": "Mild debt", "color": "#eab308" },
+    "moderate": { "max": 5, "label": "Moderate debt", "color": "#f97316" },
+    "severe": { "max": 10, "label": "Severe debt", "color": "#ef4444" },
+    "critical": { "max": 999, "label": "Critical debt", "color": "#991b1b" }
+  },
+  "scoreRanges": {
+    "excellent": { "min": 85, "label": "Excellent", "color": "#22c55e" },
+    "good": { "min": 70, "label": "Good", "color": "#84cc16" },
+    "fair": { "min": 55, "label": "Fair", "color": "#eab308" },
+    "poor": { "min": 40, "label": "Poor", "color": "#f97316" },
+    "very_poor": { "min": 0, "label": "Very Poor", "color": "#ef4444" }
+  },
+  "vigilanceHoursImpact": {
+    "comment": "Estimated PVT lapse rates per hours of sleep. Based on patterns from Van Dongen et al. (2003) and similar sleep restriction studies.",
+    "hours": [3, 4, 5, 6, 7, 8, 9, 10],
+    "lapseRate": [45, 32, 22, 14, 7, 3, 2, 2],
+    "vigilanceScore": [38, 50, 62, 72, 83, 93, 97, 100]
+  }
+}

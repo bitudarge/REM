@@ -1,0 +1,44 @@
+{
+  "comment": "Placeholder population data. Replace with actual data from NSF, CDC, or linked datasets.",
+  "populationSleepDistribution": {
+    "source": "National Sleep Foundation / CDC BRFSS — placeholder values",
+    "data": [
+      { "hours": 3, "percentile": 1, "pct_population": 1.2 },
+      { "hours": 4, "percentile": 4, "pct_population": 3.5 },
+      { "hours": 5, "percentile": 12, "pct_population": 8.3 },
+      { "hours": 6, "percentile": 28, "pct_population": 16.0 },
+      { "hours": 6.5, "percentile": 38, "pct_population": 10.0 },
+      { "hours": 7, "percentile": 52, "pct_population": 14.0 },
+      { "hours": 7.5, "percentile": 63, "pct_population": 11.0 },
+      { "hours": 8, "percentile": 78, "pct_population": 15.0 },
+      { "hours": 8.5, "percentile": 87, "pct_population": 9.0 },
+      { "hours": 9, "percentile": 93, "pct_population": 6.0 },
+      { "hours": 10, "percentile": 98, "pct_population": 5.0 },
+      { "hours": 11, "percentile": 99, "pct_population": 1.5 }
+    ]
+  },
+  "averageSleepByCountry": [
+    { "country": "Japan", "avg_hours": 6.35 },
+    { "country": "South Korea", "avg_hours": 6.57 },
+    { "country": "Saudi Arabia", "avg_hours": 6.80 },
+    { "country": "India", "avg_hours": 7.01 },
+    { "country": "United Kingdom", "avg_hours": 7.14 },
+    { "country": "Germany", "avg_hours": 7.16 },
+    { "country": "United States", "avg_hours": 7.20 },
+    { "country": "Australia", "avg_hours": 7.24 },
+    { "country": "Canada", "avg_hours": 7.30 },
+    { "country": "New Zealand", "avg_hours": 7.55 },
+    { "country": "Netherlands", "avg_hours": 7.60 }
+  ],
+  "sleepVsVigilanceResearch": {
+    "comment": "Estimated vigilance scores by sleep condition. Based on patterns from PVT research literature.",
+    "conditions": [
+      { "label": "Sleep deprived (3h)", "hours": 3, "vigilance": 35, "sd": 12 },
+      { "label": "Restricted (5h)", "hours": 5, "vigilance": 58, "sd": 10 },
+      { "label": "Restricted (6h)", "hours": 6, "vigilance": 70, "sd": 9 },
+      { "label": "Near-adequate (7h)", "hours": 7, "vigilance": 82, "sd": 7 },
+      { "label": "Rested baseline (8h)", "hours": 8, "vigilance": 93, "sd": 5 },
+      { "label": "Extended (9h)", "hours": 9, "vigilance": 97, "sd": 4 }
+    ]
+  }
+}
