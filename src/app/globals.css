@@ -105,6 +105,17 @@ input[type='range']::-moz-range-thumb {
   color: #2a2118;
 }
 
+/* ─── Mobile: hide scrollbar on rating pills ───────────────────────────────── */
+
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
 /* ─── Utility Classes ───────────────────────────────────────────────────────── */
 
 .warm-card {

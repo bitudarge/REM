@@ -130,7 +130,7 @@ export function HeatmapLab({ userInputs }: HeatmapLabProps) {
   return (
     <div className="space-y-5">
       {/* ── Header ─────────────────────────────────────────────────────────── */}
-      <div className="flex items-start justify-between gap-3 flex-wrap">
+      <div className="flex items-start justify-between gap-x-3 gap-y-3 flex-wrap">
         <div>
           <h4
             className="text-sm font-bold"

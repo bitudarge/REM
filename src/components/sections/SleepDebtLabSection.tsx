@@ -221,7 +221,7 @@ export function SleepDebtLabSection() {
         <text x="30" y="18" fontSize="9" fill="#e8c040" fontFamily="Caveat" opacity="0.9">data lab!</text>
       </svg>
 
-      <div className="relative z-10 max-w-6xl mx-auto px-6">
+      <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6">
         {/* Header */}
         <motion.div
           className="text-center mb-16"
@@ -253,10 +253,10 @@ export function SleepDebtLabSection() {
         </motion.div>
 
         {/* Top row: Heatmap + Scatter */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 lg:gap-8 mb-5 lg:mb-8">
           {/* Heatmap */}
           <motion.div
-            className="warm-card p-6 rounded-2xl"
+            className="warm-card p-4 sm:p-6 rounded-2xl"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -276,7 +276,7 @@ export function SleepDebtLabSection() {
 
           {/* Scatter */}
           <motion.div
-            className="warm-card p-6 rounded-2xl"
+            className="warm-card p-4 sm:p-6 rounded-2xl"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -304,10 +304,10 @@ export function SleepDebtLabSection() {
         </div>
 
         {/* Bottom row: Timeline + Before/After */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 lg:gap-8">
           {/* Debt timeline */}
           <motion.div
-            className="warm-card p-6 rounded-2xl"
+            className="warm-card p-4 sm:p-6 rounded-2xl"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -338,7 +338,7 @@ export function SleepDebtLabSection() {
 
           {/* Before/After */}
           <motion.div
-            className="warm-card p-6 rounded-2xl"
+            className="warm-card p-4 sm:p-6 rounded-2xl"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}

@@ -104,13 +104,15 @@ function RatingRow({
           {value}
         </span>
       </div>
-      <div className="flex gap-1">
+      {/* Scrollable horizontally on narrow screens */}
+      <div className="flex gap-1 overflow-x-auto pb-1 -mx-1 px-1 scrollbar-none">
         {Array.from({ length: max - min + 1 }, (_, i) => i + min).map((v) => (
           <motion.button
             key={v}
             onClick={() => onChange(v)}
-            className="flex-1 h-7 rounded-lg text-xs font-medium transition-all duration-150"
+            className="flex-shrink-0 h-9 rounded-lg text-xs font-medium transition-all duration-150"
             style={{
+              width: 36,
               background: v <= value ? `${color}22` : "#f5f0e8",
               border: `1px solid ${v <= value ? color + "55" : "#e8dfd0"}`,
               color: v <= value ? color : "#c4b8a8",
@@ -184,7 +186,7 @@ export function NightInputSection() {
         <path d="M 55 10 L 55 25" fill="none" stroke="#e8dfd0" strokeWidth="1" />
       </svg>
 
-      <div className="relative z-10 max-w-2xl mx-auto px-6">
+      <div className="relative z-10 max-w-2xl mx-auto px-4 sm:px-6">
 
         {/* Header */}
         <motion.div
@@ -231,7 +233,7 @@ export function NightInputSection() {
 
         {/* 3-night pickers */}
         <motion.div
-          className="warm-card rounded-3xl p-8 mb-6"
+          className="warm-card rounded-3xl p-5 sm:p-8 mb-6"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -262,7 +264,7 @@ export function NightInputSection() {
           </div>
 
           {/* 3 night pickers */}
-          <div className="grid grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6">
             <NightPicker
               label="2 nights ago"
               value={form.night1Hours}

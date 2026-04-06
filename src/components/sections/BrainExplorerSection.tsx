@@ -268,7 +268,7 @@ export function BrainExplorerSection() {
         }}
       />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-6">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6">
         {/* Section header */}
         <motion.div
           className="text-center mb-12"
@@ -307,7 +307,7 @@ export function BrainExplorerSection() {
         </motion.div>
 
         {/* Two-column layout */}
-        <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-5 gap-6 lg:gap-8 items-start">
           {/* Brain canvas — takes 3 / 5 columns */}
           <motion.div
             className="lg:col-span-3"
@@ -319,7 +319,7 @@ export function BrainExplorerSection() {
             <div
               className="warm-card rounded-2xl overflow-hidden"
               style={{
-                height: "clamp(380px, 55vw, 560px)",
+                height: "clamp(300px, 70vw, 560px)",
                 background: "linear-gradient(145deg, #fffcf5 0%, #f5f0e8 100%)",
                 border: "1px solid #e8dfd0",
                 boxShadow:

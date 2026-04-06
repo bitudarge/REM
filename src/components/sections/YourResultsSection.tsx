@@ -85,7 +85,7 @@ export function YourResultsSection() {
         <circle cx="40" cy="40" r="15" fill="none" stroke="#d95f3b" strokeWidth="1" strokeDasharray="4 3" />
       </svg>
 
-      <div className="relative z-10 max-w-4xl mx-auto px-6">
+      <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6">
 
         {/* Brain + jar hero */}
         <div className="text-center mb-12">
@@ -206,7 +206,7 @@ export function YourResultsSection() {
           </motion.div>
         ) : (
           // Ghost cards before submission
-          <div className="grid grid-cols-2 gap-4 opacity-20">
+          <div className="grid grid-cols-2 gap-3 sm:gap-4 opacity-20">
             {["Vigilance", "Memory", "Mood", "Reaction"].map((label) => (
               <div
                 key={label}
@@ -220,7 +220,7 @@ export function YourResultsSection() {
         {/* Provisional quick scores (before full submission) */}
         {!hasSubmitted && (
           <motion.div
-            className="mt-8 grid grid-cols-3 gap-4"
+            className="mt-8 grid grid-cols-3 gap-2 sm:gap-4"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.3 }}

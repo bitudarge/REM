@@ -252,7 +252,7 @@ export function WhySleepSection() {
 
       {/* Sleep Architecture Chart */}
       <motion.div
-        className="max-w-3xl mx-auto px-6 pb-16"
+        className="max-w-3xl mx-auto px-4 sm:px-6 pb-16"
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}

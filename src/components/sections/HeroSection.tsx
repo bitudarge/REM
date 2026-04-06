@@ -56,7 +56,7 @@ export function HeroSection() {
         <path d="M 5 25 L 8 18 M 5 25 L 12 24" stroke="#5a8a5f" strokeWidth="1.5" strokeLinecap="round" />
       </svg>
 
-      <div className="relative z-10 w-full max-w-2xl mx-auto px-6 py-16 flex flex-col items-center text-center">
+      <div className="relative z-10 w-full max-w-2xl mx-auto px-4 sm:px-6 py-16 flex flex-col items-center text-center">
 
         {/* Brain character — floats gently */}
         <motion.div
